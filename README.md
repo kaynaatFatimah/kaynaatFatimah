@@ -35,7 +35,6 @@ Outside tech, I enjoy socializing with friends and family, 🎮 playing puzzle g
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)&nbsp;
 ![Kafka](https://img.shields.io/badge/kafka-231F20.svg?style=for-the-badge&logo=apache-kafka&logoColor=white)&nbsp;
 
-<img align="right" width=300px alt="Coder" src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/06f21a161921919.63cd7887d0a70.gif"/>
 
 
 ###### Deployment & Cloud Services:
